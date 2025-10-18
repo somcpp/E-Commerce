@@ -4,6 +4,6 @@ export function fetchCount(amount = 1) {
     const response =  fetch('http://localhost:8080')
     const data = response.json
     resolve({data}) //d
-  }
+    }
   );
 }
